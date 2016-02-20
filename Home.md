@@ -4,6 +4,6 @@ In this wiki I give a brief introduction to neural network and motivate the part
 
 
 Test math: 
-$y=\left(\sum_i \tanh(f^2(x_i))\right)$
+$$y=\left(\sum_i \tanh(f^2(x_i))\right)$$
 
 
