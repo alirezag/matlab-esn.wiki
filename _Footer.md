@@ -1,5 +1,4 @@
--- 
-Alireza Goudarzi
+ Alireza Goudarzi
 --------------------------------------------------
 | Department of Computer Science
 | University of New Mexico
